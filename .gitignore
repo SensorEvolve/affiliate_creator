@@ -1,0 +1,9 @@
+.claude/
+.env
+.env.local
+.env*.local
+node_modules/
+.tmp/
+data/
+memory/logs/
+*.db
